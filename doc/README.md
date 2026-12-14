@@ -29,4 +29,8 @@
 ## Документы
 
 - [scope.md](scope.md) — объём работ, исходные данные, состав платы.
+- [eg_units.md](eg_units.md) — разбор схем EG (kB.EG rev010) по листам: что
+  берём в base_plc, цепи, номиналы, защита.
+- [eg_pdf_text.py](eg_pdf_text.py) — выгрузка текстового слоя PDF EG в
+  `output/eg_pages/pNN.txt` (PyMuPDF).
 - [changelog.md](changelog.md) — история выполненных изменений.
