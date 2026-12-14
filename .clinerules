@@ -1,0 +1,41 @@
+# Правила проекта hardware_atstart (KiCad 10)
+
+## С чего начинать работу (новая сессия)
+1. Прочитать `.clinerules`, `doc/README.md` и последние записи `doc/changelog.md` — понять текущее состояние и договорённости.
+2. Проверить состояние репозитория: `git status`, `git log --oneline -5`; убедиться, что рабочее дерево чистое.
+3. Настроить MCP на актуальные файлы: `kicad_set_project` (project_dir — корень проекта, `main_board.kicad_pcb`, `main_board.kicad_sch`).
+4. Проверить связь с KiCad GUI (`kicad_get_version`). Если IPC недоступен — работать через file-backed режим и напомнить пользователю открыть `main_board.kicad_pro` в KiCad.
+5. Выполнить `run_erc` и `run_drc` и сверить с известным состоянием из `doc/README.md` (ERC: 1 исключённое `pin_not_connected` на J7 `SH`; DRC: 2 предупреждения + 171 неподключённый элемент). Новые находки — повод разобраться до правок.
+6. По итогам работы обновить `doc/changelog.md` и закоммитить изменения по правилам раздела «Git».
+
+## Проект
+- Корневые файлы: `main_board.kicad_pro`, `main_board.kicad_sch`, `main_board.kicad_pcb` (переименованы из `Mini_Control_24v.*`).
+- Дочерние листы схемы: `USB_Interface`, `Digital_inputs`, `Digital_Outputs`, `Power_Supply`, `RS_485_interface` (файлы `*.kicad_sch` в корне).
+- Плата не трассирована: 60 компонентов, 0 дорожек/переходов/полигонов.
+- Известные результаты проверок: ERC — 1 исключённое нарушение (`pin_not_connected` на J7 `SH`, лист `/USB_Interface/`, исключение в `erc_exclusions` файла `main_board.kicad_pro`); DRC — 2 предупреждения `Silkscreen clipped by board edge` и 171 неподключённый элемент (следствие отсутствия трассировки).
+
+## Git
+- Сообщение коммита: первая строка — краткий заголовок (без точки в конце), затем **обязательно пустая строка**, затем тело — маркированный список, что и зачем сделано. Язык сообщений — русский.
+  Пример:
+  ```
+  Переименован корневой проект Mini_Control_24v -> main_board
+
+  - git mv Mini_Control_24v.kicad_pro -> main_board.kicad_pro
+  - Обновлены внутренние ссылки в файлах проекта
+  ```
+- Переименования/перемещения файлов — только через `git mv` (сохранение истории).
+- В репозитории храним только: `.gitignore`, `.clinerules`, `doc/`, `*.kicad_sch`, `*.kicad_pcb`, `*.kicad_pro`, `Gerber/`.
+- Не коммитить: `output/`, `.history/`, `*-backups/`, `*.kicad_prl`, `*.lck`, `~*`, `fp-info-cache` (см. `.gitignore`).
+
+## KiCad
+- После переименования файлов/проекта проверять жёсткие ссылки на старые имена: `meta.filename` и `schematic.top_level_sheets[].filename` в `.kicad_pro`; `(sheetfile "...")` в `.kicad_pcb`; `(project "...")` в блоках `(instances ...)` всех `.kicad_sch` (включая дочерние листы).
+- После изменений: `kicad_set_project` на актуальные `main_board.*`, затем `run_erc` и `run_drc` через MCP; убедиться, что в отчётах поле `source` указывает на `main_board.kicad_sch` / `main_board.kicad_pcb`.
+- Редактируя текстовые файлы KiCad вручную: сохранять кодировку UTF-8 без BOM и существующие переводы строк (`main_board.kicad_pro` — LF, `*.kicad_sch`/`*.kicad_pcb` — CRLF); после правки `.kicad_pro` проверять валидность JSON.
+- Живой IPC с KiCad GUI привязан к открытому файлу: после переименования проекта нужно заново открыть `main_board.kicad_pro` в KiCad. MCP умеет работать через file-backed fallback на `main_board.kicad_pcb`.
+- Настройки MCP/CLI пишут отчёты в `output/` — эта папка в `.gitignore`, коммитить отчёты не нужно.
+
+## Документация
+- В документации писать только суть и важную информацию, без описания очевидного и подробных пересказов.
+- Общий объём одного документа в `doc/` — не более 120 строк.
+- Всё выполненное фиксировать в `doc/changelog.md`: новые записи сверху, дата + краткий заголовок + список изменений.
+- Обзор структуры и текущего состояния проекта поддерживать в `doc/README.md`.
