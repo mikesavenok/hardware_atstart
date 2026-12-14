@@ -1756,7 +1756,7 @@
 			(uuid "d396a77f-f541-410c-a236-b4341edb38fc")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "#PWR037")
 					(unit 1)
@@ -1837,7 +1837,7 @@
 			(uuid "e1fbc606-1aca-4b28-a579-0fecb70f4233")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "#PWR038")
 					(unit 1)
@@ -1918,7 +1918,7 @@
 			(uuid "96e6ad69-df18-47f9-b5ae-2206858d050a")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "#PWR039")
 					(unit 1)
@@ -2014,7 +2014,7 @@
 			(uuid "afc0b12f-0520-496a-98df-fefb23dc732c")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "D8")
 					(unit 1)
@@ -2105,7 +2105,7 @@
 			(uuid "c8a5a983-b340-47ec-9737-b6fcf57e5c53")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "R13")
 					(unit 1)
@@ -2196,7 +2196,7 @@
 			(uuid "82883065-3e9c-4f19-ba00-3ed3d2187d5c")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "R12")
 					(unit 1)
@@ -2274,7 +2274,7 @@
 			(uuid "d1ec98c0-1bf6-4227-9ba0-cba02a1d2a37")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "#PWR036")
 					(unit 1)
@@ -2385,7 +2385,7 @@
 			(uuid "f1906210-40ca-4457-ab5e-4b861d34fd90")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "U4")
 					(unit 1)
@@ -2478,7 +2478,7 @@
 			(uuid "190ea202-9b9b-4f5b-8823-b4b031c0b613")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/ea873e57-8f9b-42d1-961e-feb26651a153"
 					(reference "C13")
 					(unit 1)

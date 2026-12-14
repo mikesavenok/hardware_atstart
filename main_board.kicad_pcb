@@ -204,7 +204,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/321673dc-86b4-4d91-9706-a6f7f5dec27a")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -380,7 +380,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/bf9c6ec3-9a94-4fda-889e-ca3b573708b1")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1258,7 +1258,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0212383c-f6e6-4a8b-bcde-b18e4813d795")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -1899,7 +1899,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/66f3a233-28ca-4087-80ae-2f61b5e32a4f")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -2083,7 +2083,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/8cea24e0-d94f-471e-8b54-9e29f302d747")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3365,7 +3365,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/87c696df-cda7-4c63-8f17-876968369731")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5116,7 +5116,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/319a0bc1-f20f-47a6-83fc-75883b6ecd1e")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6218,7 +6218,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/87e694e7-95da-4325-b73a-6c833eb46c94")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6526,7 +6526,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/72de43fd-0523-4aff-9620-b5e1ac7f445a")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7090,7 +7090,7 @@
 		(property ki_fp_filters "LQFP*7x7mm*P0.5mm*")
 		(path "/57155b0c-6e13-4d1c-92e8-ebf3b9648e47")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8318,7 +8318,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/adad6056-3ba0-48a4-ac0c-4b72354f5d51")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9190,7 +9190,7 @@
 		(property ki_fp_filters "Connector*:*_2x??_*")
 		(path "/8826b080-b005-4b26-83f9-e70c6bd5b4cd")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -9813,7 +9813,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0611e0ad-a127-478a-8f90-debee1145f3f")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11405,7 +11405,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/4baf091f-c7b6-42cb-913f-8fe95a0a4eeb")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -11857,7 +11857,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/28d74a1d-3d46-4ee6-9451-f4846d014f53")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13139,7 +13139,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a9d71ef7-ab93-4df4-a589-4d8ad69670b7")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -13652,7 +13652,7 @@
 		(property ki_fp_filters "TerminalBlock*:*")
 		(path "/53faf737-3cd9-4d68-b4ff-53e7332c26be")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -16831,7 +16831,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/9b1239c7-41a2-427e-b5d1-53b9edc7aa16")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -17002,7 +17002,7 @@
 		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/c900691e-baa4-4f3f-a95c-4c713cdfdd8e")
 		(sheetname "/")
-		(sheetfile "Mini_Control_24v.kicad_sch")
+		(sheetfile "main_board.kicad_sch")
 		(units
 			(unit
 				(name "A")

@@ -1707,7 +1707,7 @@
 			(uuid "99bc694e-2e40-4b10-a4df-4d0105a0c3c6")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/bd2681d6-348e-4cac-8bd3-8b4753f062db"
 					(reference "#PWR048")
 					(unit 1)
@@ -1841,7 +1841,7 @@
 			(uuid "82681ba7-ddb0-41bf-85a1-8a065947c231")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/bd2681d6-348e-4cac-8bd3-8b4753f062db"
 					(reference "U8")
 					(unit 1)
@@ -1920,7 +1920,7 @@
 			(uuid "1c3e5812-feb8-4bd9-823e-edcd1bbd5d5a")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/bd2681d6-348e-4cac-8bd3-8b4753f062db"
 					(reference "F3")
 					(unit 1)
@@ -2023,7 +2023,7 @@
 			(uuid "ad52f122-1e56-4589-a930-6088ec82c121")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/bd2681d6-348e-4cac-8bd3-8b4753f062db"
 					(reference "K1")
 					(unit 1)
@@ -2102,7 +2102,7 @@
 			(uuid "a2eef781-845f-4fd8-8ef7-06bb45ebd30f")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/bd2681d6-348e-4cac-8bd3-8b4753f062db"
 					(reference "F2")
 					(unit 1)
@@ -2205,7 +2205,7 @@
 			(uuid "7c5042f8-381f-4611-835d-b19a2c4eb64c")
 		)
 		(instances
-			(project "Mini_Control_24v"
+			(project "main_board"
 				(path "/04aceb8f-9f3e-4997-be3f-81efae97b004/bd2681d6-348e-4cac-8bd3-8b4753f062db"
 					(reference "K2")
 					(unit 1)

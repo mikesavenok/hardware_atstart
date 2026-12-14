@@ -477,7 +477,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Mini_Control_24v.kicad_pro",
+    "filename": "main_board.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -670,7 +670,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Mini_Control_24v.kicad_sch",
+        "filename": "main_board.kicad_sch",
         "name": "Корневой лист",
         "uuid": "04aceb8f-9f3e-4997-be3f-81efae97b004"
       }
