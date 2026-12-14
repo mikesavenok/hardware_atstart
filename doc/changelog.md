@@ -11,6 +11,11 @@
 - Gerber EG (`C:\Embedded\Artery\EG\Gerber`, rev003) для схемы не используется:
   в нём нет позиций, номиналов и цепей; только как механическая сверка.
 - `doc/README.md`: ссылки на `eg_units.md` и `eg_pdf_text.py`.
+- Добавлен `doc/atstart_ref.md` — справка AT32F437ZMT7 / AT-START-F437
+  (HEXT 8 МГц → PLL 250 МГц, PA8 = CLKOUT1 25 МГц, RMII-пины AT32, DM9162
+  addr 0x03, USART1/2/3 с DE, I2C1 PB6/PB7) из проекта прошивки.
+- `.clinerules`: в стартовый чек-лист добавлена ссылка на `doc/eg_units.md`
+  и `doc/atstart_ref.md` — схемы заново не изучать.
 
 ## 2026-12-14 — Ветка base_plc, решения по составу
 

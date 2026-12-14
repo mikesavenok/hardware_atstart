@@ -2,6 +2,7 @@
 
 ## С чего начинать работу (новая сессия)
 1. Прочитать `.clinerules`, `doc/README.md` и последние записи `doc/changelog.md` — понять текущее состояние и договорённости.
+   Разбор схем EG — `doc/eg_units.md`, справка AT32/AT-START — `doc/atstart_ref.md`; PDF-схемы EG заново не изучать (детали — `doc/eg_pdf_text.py`).
 2. Проверить состояние репозитория: `git status`, `git log --oneline -5`; убедиться, что рабочее дерево чистое.
 3. Настроить MCP на актуальные файлы: `kicad_set_project` (project_dir — корень проекта, `main_board.kicad_pcb`, `main_board.kicad_sch`).
 4. Проверить связь с KiCad GUI (`kicad_get_version`). Если IPC недоступен — работать через file-backed режим и напомнить пользователю открыть `main_board.kicad_pro` в KiCad.
