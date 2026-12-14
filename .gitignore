@@ -1,10 +1,12 @@
-# Временные файлы и бэкапы из вашего скриншота
-.history/
-Mini_Control_24v-backups/
+# Временные файлы KiCad
 *.lck
-
-# Стандартные временные файлы KiCad (рекомендуется добавить)
-*-backups/
-*.bck
+~*
 *.kicad_prl
-*.fp-info-cache
+*-backups/
+fp-info-cache
+
+# Отчёты MCP / CLI
+output/
+
+# Локальная история VS Code
+.history/
