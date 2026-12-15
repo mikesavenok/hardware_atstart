@@ -101,7 +101,7 @@
   9 I2C_SCL, 10 I2C_SDA; TVS USBLC6-2SC6 (VD4/VD5); I2C-расширитель (DD15),
   буферы SN74LVC1G32DBVR/SN74LVC2G17DCKR, ключи MUN5235DW1T1G/DMN62D0UDW-7,
   RS485_2 через L7 11мкГн, VD8 SM712-02HTG, 12Ω → RS485C_P/N; #RES, INT,
-  PWR_ON/SLAVE_ON. В base_plc не входит.
+  PWR_ON/SLAVE_ON. В plc_start не входит.
 
 ## Где искать детали без просмотра PDF
 
@@ -110,7 +110,7 @@
   запуск: `python doc\eg_pdf_text.py`. Рендер PNG при необходимости —
   `pix = page.get_pixmap(dpi=150)`.
 
-## Итог для base_plc
+## Итог для plc_start
 
 - Берём: питание (стр. 3), вход/защиту X9 и выход X10 (стр. 15), канал
   RS-485 (стр. 6), USB с изоляцией (стр. 13), X5 (стр. 12), супервизор и SWD.

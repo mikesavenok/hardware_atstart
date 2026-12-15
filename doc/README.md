@@ -30,7 +30,7 @@
 
 - [scope.md](scope.md) — объём работ, исходные данные, состав платы.
 - [eg_units.md](eg_units.md) — разбор схем EG (kB.EG rev010) по листам: что
-  берём в base_plc, цепи, номиналы, защита.
+  берём в plc_start, цепи, номиналы, защита.
 - [atstart_ref.md](atstart_ref.md) — справка AT32F437ZMT7 / AT-START-F437:
   тактирование, RMII+DM9162, USART1/2/3 с DE (из проекта прошивки).
 - [eg_pdf_text.py](eg_pdf_text.py) — выгрузка текстового слоя PDF EG в
